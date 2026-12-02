@@ -1,0 +1,7 @@
+1. Installed Visual Studio Code for C/C++ programming.
+2. Installed the Microsoft C/C++ extension in VS Code.
+3. Installed and configured GCC using MSYS2 MinGW-w64.
+4. Verified the GCC installation using the gcc --version command.
+5. Created a C program named hello.c.
+6. Compiled the program using gcc hello.c -o hello.exe and executed it successfully.
+7. Resolved the initial folder navigation issue and successfully displayed "Hello, World!" in the terminal.
